@@ -146,9 +146,8 @@
               "image": "/assets/projects/elk-grove-toy-drive.jpg",
               "imageAlt": "Community members on stage at the Elk Grove Toy Drive Celebration",
               "next": {
-                "label": "Sun, Dec 6, 2026",
-                "sort": "2026-12-06",
-                "status": "tentative"
+                "label": "Sun, Dec 6, 2026 · 3:30–7:30 PM",
+                "sort": "2026-12-06"
               },
               "body": "The annual Elk Grove Toy Drive Celebration engages the community in holiday celebrations while collecting toys to donate to local charities supporting children in need."
             },
