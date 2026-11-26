@@ -423,6 +423,7 @@ const blockRenderers = {
     </section>`;
   },
   gallery(b) {
+    const group = b.id || (b.heading ? b.heading.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") : "gallery");
     const items = b.items
       .map((g) => {
         const pic = img(g.image, g.caption);
@@ -433,9 +434,9 @@ const blockRenderers = {
         const size = b.framed && b.fit !== "cover" ? imageSize(g.image) : null;
         const landscape = size && size.width > size.height ? " is-landscape" : "";
         const label = b.noun ? `${g.caption} ${b.noun}` : g.caption;
-        const lightbox = `href="${esc(g.image)}" data-lightbox data-caption="${esc(g.caption)}" data-alt="${esc(label)}"`;
+        const lightbox = `href="${esc(g.image)}" data-ls-lightbox data-ls-lightbox-group="${esc(group)}" data-ls-lightbox-caption="${esc(g.caption)}" data-ls-lightbox-alt="${esc(label)}"`;
         const framed = b.framed
-          ? `<div class="gallery-frame"><a ${lightbox} aria-label="Enlarge ${esc(label)}">${pic}</a><a class="gallery-zoom" ${lightbox} tabindex="-1" aria-hidden="true">${ZOOM_ICON}</a></div>`
+          ? `<div class="gallery-frame"><a ${lightbox} aria-label="Enlarge ${esc(label)}">${pic}</a><span class="gallery-zoom" aria-hidden="true">${ZOOM_ICON}</span></div>`
           : media;
         return `<figure class="gallery-item${landscape}">${framed}<figcaption>${cap}${g.sub ? `<span>${esc(g.sub)}</span>` : ""}</figcaption></figure>`;
       })

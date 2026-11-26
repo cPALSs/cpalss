@@ -1108,6 +1108,7 @@ h3 {
   backdrop-filter: blur(4px);
   color: var(--maroon);
   box-shadow: 0 1px 3px rgba(43, 29, 26, 0.2);
+  pointer-events: none;
   transition: background 0.15s, color 0.15s, transform 0.15s;
 }
 
@@ -1116,64 +1117,6 @@ h3 {
   background: rgba(140, 35, 40, 0.85);
   color: #fff;
   transform: scale(1.06);
-}
-
-/* Lightbox */
-
-.lightbox {
-  max-width: none;
-  max-height: none;
-  margin: auto;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  overflow: visible;
-}
-
-.lightbox::backdrop {
-  background: rgba(20, 12, 10, 0.88);
-}
-
-.lightbox-figure {
-  margin: 0;
-  text-align: center;
-}
-
-.lightbox-figure img {
-  display: block;
-  max-width: min(92vw, 75rem);
-  max-height: 84vh;
-  margin: 0 auto;
-  border-radius: 0.4rem;
-  background: #fff;
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
-}
-
-.lightbox-figure figcaption {
-  margin-top: 0.75rem;
-  color: #fff;
-  font-family: var(--font-display);
-  font-weight: 600;
-}
-
-.lightbox-close {
-  position: fixed;
-  top: 1rem;
-  right: 1rem;
-  width: 2.75rem;
-  height: 2.75rem;
-  border: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
-  color: var(--ink);
-  font-size: 1.6rem;
-  line-height: 1;
-  cursor: pointer;
-}
-
-.lightbox-close:hover,
-.lightbox-close:focus-visible {
-  background: #fff;
 }
 
 .gallery-item figcaption {
