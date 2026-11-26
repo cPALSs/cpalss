@@ -1,0 +1,31 @@
+{
+  "designSystem": "cPALSs/design-system",
+  "commit": "33ba3282467bc06714e4da9380bb9436d2b0b498",
+  "shortCommit": "33ba328",
+  "syncedAt": "2026-11-26T19:01:08.139Z",
+  "theme": "caphe",
+  "experimental": [
+    "checklist",
+    "collapsible",
+    "data-table",
+    "icon",
+    "infobox",
+    "lightbox",
+    "sheet",
+    "tabs",
+    "toc-drawer"
+  ],
+  "files": {
+    "lsds.css": "3aba240f5541d963",
+    "lsds.js": "efa35b52463a0323",
+    "lsds.iife.js": "38a67a02c48b5b34",
+    "themes/caphe.css": "7b2c1d3e56039afd",
+    "fonts/Metropolis-Bold.woff2": "11b188f6644cac12",
+    "fonts/Metropolis-BoldItalic.woff2": "1f252e3c6a9ed31c",
+    "fonts/Metropolis-Medium.woff2": "6a789410a07fb6ef",
+    "fonts/Metropolis-Regular.woff2": "92e2ea5818cd0b32",
+    "fonts/Metropolis-RegularItalic.woff2": "6d1d4305840a61ca",
+    "fonts/Metropolis-SemiBold.woff2": "625a5acbff09f910",
+    "fonts/metropolis.css": "eb0bc7bcb4458bf1"
+  }
+}

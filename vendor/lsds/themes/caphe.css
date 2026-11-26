@@ -1,0 +1,68 @@
+/* src/themes/caphe.css */
+@layer lsds.tokens {
+  [data-ls-theme=caphe],
+  [data-ls-theme=cpalss],
+  [data-ls-theme=portal] {
+    color-scheme: light;
+    --ls-background: #fbf8f1;
+    --ls-foreground: #2b1d1a;
+    --ls-card: #ffffff;
+    --ls-card-foreground: #2b1d1a;
+    --ls-surface-raised: #f8f0da;
+    --ls-primary: #8c2328;
+    --ls-primary-hover: #6a181c;
+    --ls-primary-foreground: #ffffff;
+    --ls-primary-soft: rgba(140, 35, 40, 0.12);
+    --ls-secondary: #f3e6c0;
+    --ls-secondary-hover: #ebd9a4;
+    --ls-secondary-foreground: #2b1d1a;
+    --ls-muted: #f8f0da;
+    --ls-muted-foreground: #6b5a55;
+    --ls-accent: #f8f0da;
+    --ls-accent-foreground: #2b1d1a;
+    --ls-border: rgba(43, 29, 26, 0.12);
+    --ls-input: rgba(43, 29, 26, 0.24);
+    --ls-ring: #8c2328;
+    --ls-overlay: rgba(43, 29, 26, 0.45);
+    --ls-shadow-md: 0 1px 2px rgba(43, 29, 26, 0.06), 0 8px 24px rgba(43, 29, 26, 0.07);
+    --ls-shadow-lg: 0 16px 40px rgba(43, 29, 26, 0.16);
+    --ls-heading: #2b1d1a;
+    --ls-lead: #6b5a55;
+    --ls-brand-gold: #b8892c;
+    --ls-brand-gold-foreground: #2b1d1a;
+    --ls-destructive: #991b1b;
+    --ls-destructive-soft: #fee2e2;
+    --ls-destructive-foreground: #991b1b;
+    --ls-info: #3730a3;
+    --ls-info-soft: #e0e7ff;
+    --ls-info-foreground: #3730a3;
+    --ls-warning: #92400e;
+    --ls-warning-soft: #fef3c7;
+    --ls-warning-foreground: #92400e;
+    --ls-success: #166534;
+    --ls-success-soft: #dcfce7;
+    --ls-success-foreground: #166534;
+    --ls-copied-fg: #137333;
+    --ls-copied-bg: #e6f4ea;
+    --ls-copied-border: #b7dfc2;
+    --ls-copy-fail-fg: #b42318;
+    --ls-copy-fail-bg: #fdecea;
+    --ls-copy-fail-border: #f5c2c0;
+    --ls-sponsor-bg: #ffffff;
+    --ls-sponsor-fg: #2b1d1a;
+    --ls-sponsor-opacity: 1;
+    --ls-sponsor-border: rgba(43, 29, 26, 0.12);
+    --ls-sponsor-dark-fg: #fbf8f1;
+    --ls-sponsor-dark-border: rgba(251, 248, 241, 0.22);
+  }
+  [data-ls-theme=caphe],
+  [data-ls-theme=cpalss],
+  [data-ls-theme=portal] {
+    --ls-media-bg: rgb(0 0 0 / 0.94);
+    --ls-media-fg: rgb(255 255 255);
+    --ls-media-muted: rgb(255 255 255 / 0.72);
+    --ls-media-chip: rgb(255 255 255 / 0.14);
+    --ls-media-chip-hover: rgb(255 255 255 / 0.26);
+    --ls-media-video-bg: rgb(0 0 0);
+  }
+}

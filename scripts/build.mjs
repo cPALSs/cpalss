@@ -113,6 +113,8 @@ function renderHead(page) {
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/vendor/lsds/lsds.css" />
+  <link rel="stylesheet" href="/vendor/lsds/themes/caphe.css" />
   <link rel="stylesheet" href="/site.css" />
 </head>`;
 }
@@ -563,7 +565,7 @@ function renderPage(page) {
   <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js" defer></script>`
     : "";
   return `<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-ls-theme="caphe" data-ls-scheme="light">
 ${renderHead(page)}
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -576,6 +578,7 @@ ${renderHead(page)}
   </main>
   ${renderFooter()}
   ${chartScripts}
+  <script src="/vendor/lsds/lsds.iife.js" defer></script>
   <script src="/site.js" defer></script>
 </body>
 </html>
