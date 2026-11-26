@@ -1,8 +1,8 @@
 {
   "designSystem": "cPALSs/design-system",
-  "commit": "f5abee546baf5bdde8b55a951e9e64add1bae9fd",
-  "shortCommit": "f5abee5",
-  "syncedAt": "2026-11-26T19:12:31.692Z",
+  "commit": "94ff67ea0d476e82085c1304aae16af6163ed0f4",
+  "shortCommit": "94ff67e",
+  "syncedAt": "2026-11-26T19:37:54.155Z",
   "theme": "caphe",
   "experimental": [
     "checklist",
@@ -16,9 +16,9 @@
     "toc-drawer"
   ],
   "files": {
-    "lsds.css": "495ede330c1d961e",
-    "lsds.js": "8da5a6ea4278af1d",
-    "lsds.iife.js": "477260220b3e3211",
+    "lsds.css": "c7d31fff9358a4e1",
+    "lsds.js": "664d7a1285c90405",
+    "lsds.iife.js": "098d52d167246504",
     "themes/caphe.css": "7b2c1d3e56039afd",
     "fonts/Metropolis-Bold.woff2": "11b188f6644cac12",
     "fonts/Metropolis-BoldItalic.woff2": "1f252e3c6a9ed31c",
