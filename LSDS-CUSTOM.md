@@ -1,6 +1,6 @@
 # LSDS Adoption & Remaining Custom Code (`cpalss`)
 
-Wired onto `cPALSs/design-system@33ba328` (`vendor/lsds/` + `lsds.lock.json`).
+Wired onto `cPALSs/design-system@f5abee5` (`vendor/lsds/` + `lsds.lock.json`).
 
 ## What was wired
 
