@@ -1162,6 +1162,38 @@ h3 {
   object-fit: contain;
 }
 
+/* fit: "blur" — flier contained over a blurred copy of itself (as on elkgrovetoydrive.com Memories) */
+.gallery-blur .gallery-frame {
+  background: #111;
+}
+
+.gallery-blur .gallery-frame:not(:has(.gallery-frame-bg)) {
+  background: #fff;
+}
+
+.gallery-blur .gallery-frame > a:first-child {
+  position: relative;
+  z-index: 1;
+}
+
+.gallery-blur .gallery-item img {
+  object-fit: contain;
+  background: transparent;
+}
+
+.gallery-frame-bg {
+  position: absolute;
+  inset: -10%;
+  background-size: cover;
+  background-position: center;
+  filter: blur(16px) brightness(0.75);
+  transform: scale(1.1);
+}
+
+.gallery-blur .gallery-zoom {
+  z-index: 2;
+}
+
 .gallery-zoom {
   position: absolute;
   right: 0.6rem;

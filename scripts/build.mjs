@@ -451,7 +451,7 @@ const blockRenderers = {
         const label = b.noun ? `${g.caption} ${b.noun}` : g.caption;
         const lightbox = `href="${esc(g.image)}" data-ls-lightbox data-ls-lightbox-group="${esc(group)}" data-ls-lightbox-caption="${esc(g.caption)}" data-ls-lightbox-alt="${esc(label)}"`;
         const framed = b.framed
-          ? `<div class="gallery-frame"><a ${lightbox} aria-label="Enlarge ${esc(label)}">${pic}</a><span class="gallery-zoom" aria-hidden="true">${ZOOM_ICON}</span></div>`
+          ? `<div class="gallery-frame"><a ${lightbox} aria-label="Enlarge ${esc(label)}">${pic}</a><span class="gallery-zoom" aria-hidden="true">${ZOOM_ICON}</span>${b.fit === "blur" && g.blur !== false ? `<span class="gallery-frame-bg" style="background-image: url('${esc(g.image)}')" aria-hidden="true"></span>` : ""}</div>`
           : media;
         return `<figure class="gallery-item${landscape}">${framed}<figcaption>${cap}${g.sub ? `<span>${esc(g.sub)}</span>` : ""}</figcaption></figure>`;
       })
@@ -459,7 +459,7 @@ const blockRenderers = {
     return `<section class="block block-gallery">
       ${b.heading ? `<h2>${esc(b.heading)}</h2>` : ""}
       ${b.lead ? `<p class="lead">${b.lead}</p>` : ""}
-      <div class="gallery${b.wide ? " gallery-wide" : ""}${(b.items || []).length === 1 ? " gallery-single" : ""}${b.framed ? " gallery-framed" : ""}"${b.aspect ? ` style="--frame-aspect: ${esc(b.aspect)}"` : ""}>
+      <div class="gallery${b.wide ? " gallery-wide" : ""}${(b.items || []).length === 1 ? " gallery-single" : ""}${b.framed ? " gallery-framed" : ""}${b.fit === "blur" ? " gallery-blur" : ""}"${b.aspect ? ` style="--frame-aspect: ${esc(b.aspect)}"` : ""}>
         ${items}
       </div>
       ${b.note ? `<p class="table-note">${b.note}</p>` : ""}

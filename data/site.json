@@ -274,9 +274,11 @@
             },
             {
               "image": "/assets/justice-for-jacky/volunteer-signup-qr.png",
-              "caption": "Volunteer sign-up QR code"
+              "caption": "Volunteer sign-up QR code",
+              "blur": false
             }
-          ]
+          ],
+          "fit": "blur"
         },
         {
           "type": "links",
