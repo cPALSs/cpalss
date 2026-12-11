@@ -468,7 +468,7 @@ const blockRenderers = {
   feature(b) {
     const pic = b.image ? img(b.image, b.imageAlt) : "";
     const media = b.image
-      ? `<div class="feature-media${b.imageNarrow ? " feature-media-narrow" : ""}${b.imageAlign === "start" ? " feature-media-start" : ""}${b.imageBleed ? " feature-media-bleed" : ""}">${b.imageHref ? `<a${linkAttrs(b.imageHref)}>${pic}</a>` : pic}</div>`
+      ? `<div class="feature-media${b.imageNarrow ? " feature-media-narrow" : ""}${b.imageAlign === "start" ? " feature-media-start" : ""}${b.imageBleed ? " feature-media-bleed" : ""}">${b.imageLightbox ? `<a class="feature-zoom" href="${esc(b.image)}" data-ls-lightbox data-ls-lightbox-alt="${esc(b.imageAlt)}" aria-label="Enlarge ${esc(b.imageAlt)}">${pic}<span class="gallery-zoom" aria-hidden="true">${ZOOM_ICON}</span></a>` : b.imageHref ? `<a${linkAttrs(b.imageHref)}>${pic}</a>` : pic}</div>`
       : "";
     const text = b.heading || b.paragraphs || b.body
       ? `<div class="feature-text">

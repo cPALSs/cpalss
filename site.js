@@ -286,10 +286,13 @@
     e.preventDefault();
     var url = btn.getAttribute("data-share-url") || location.href;
     var data = { title: btn.getAttribute("data-share-title") || document.title, text: btn.getAttribute("data-share-text") || "", url: url };
-    var label = btn.textContent;
+    var host = btn.querySelector(".share-toast") ? btn : (btn.parentNode && btn.parentNode.querySelector(".share-icon")) || btn;
+    var toast = host.querySelector(".share-toast");
     function copied(ok) {
-      btn.textContent = ok ? "Link copied" : "Copy failed";
-      setTimeout(function () { btn.textContent = label; }, 2000);
+      if (!toast) return;
+      toast.textContent = ok ? "Link copied" : "Copy failed";
+      host.classList.add("is-toast");
+      setTimeout(function () { host.classList.remove("is-toast"); toast.textContent = ""; }, 2000);
     }
     if (navigator.share) {
       navigator.share(data).catch(function () {});

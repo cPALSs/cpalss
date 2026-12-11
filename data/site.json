@@ -224,18 +224,17 @@
           "image": "/assets/justice-for-jacky/sacramento-rally-flier.jpg",
           "imageAlt": "Justice for Jacky: Sacramento Rally for Justice flier, Saturday December 12, 2026, 11:00 AM to 12:30 PM, California State Capitol West Steps",
           "imageNarrow": true,
-          "imageHref": "/assets/justice-for-jacky/sacramento-rally-flier.jpg",
           "heading": "Sacramento Rally for Justice",
           "body": "cPALSs, NVCC and VACOS are partnering with UCA (United Chinese Americans) to call for Justice for Jacky. Let's come together as ONE COMMUNITY to stand against violence and support Jacky's family.",
           "paragraphs": [
             "<strong>When:</strong> Saturday, December 12, 2026, 11:00 AM–12:30 PM",
-            "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
+            "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814 <span class=\"map-links\"><a class=\"map-link\" href=\"https://www.google.com/maps/search/?api=1&amp;query=California%20State%20Capitol%20West%20Steps%2C%201315%2010th%20St%2C%20Sacramento%2C%20CA%2095814\" target=\"_blank\" rel=\"noopener\" title=\"Open in Google Maps\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg>Google Maps</a><a class=\"map-link\" href=\"https://maps.apple.com/?q=California%20State%20Capitol%20West%20Steps&amp;address=1315%2010th%20St%2C%20Sacramento%2C%20CA%2095814\" target=\"_blank\" rel=\"noopener\" title=\"Open in Apple Maps\"><svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.5\"/></svg>Apple Maps</a></span>",
             "<a class=\"btn\" href=\"https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer</a> <a class=\"btn btn-ghost\" href=\"/justice-for-jacky/press-release/\">Press release</a>",
-            "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\">cpalss.com/justice-for-jacky</a>",
-            "<button type=\"button\" class=\"btn btn-ghost\" data-share data-share-url=\"https://cpalss.com/justice-for-jacky/\" data-share-title=\"Justice for Jacky: Sacramento Rally\" data-share-text=\"National Jacky Liang Day rally, Sat Dec 12, 11 AM–12:30 PM, CA State Capitol West Steps. Volunteer, fliers and details:\">Share this page</button>"
+            "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\" data-share data-share-url=\"https://cpalss.com/justice-for-jacky/\" data-share-title=\"Justice for Jacky: Sacramento Rally\" data-share-text=\"National Jacky Liang Day rally, Sat Dec 12, 11 AM–12:30 PM, CA State Capitol West Steps. Volunteer, fliers and details:\">cpalss.com/justice-for-jacky</a><button type=\"button\" class=\"share-icon\" aria-label=\"Share this page\" title=\"Share this page\" data-share data-share-url=\"https://cpalss.com/justice-for-jacky/\" data-share-title=\"Justice for Jacky: Sacramento Rally\" data-share-text=\"National Jacky Liang Day rally, Sat Dec 12, 11 AM–12:30 PM, CA State Capitol West Steps. Volunteer, fliers and details:\"><svg viewBox=\"0 0 24 24\" width=\"20\" height=\"20\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3v12M7.5 7.5 12 3l4.5 4.5\"/><path d=\"M8 11H6a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-2\"/></svg><span class=\"share-toast\" role=\"status\" aria-live=\"polite\"></span></button>"
           ],
           "imageAlign": "start",
-          "imageBleed": true
+          "imageBleed": true,
+          "imageLightbox": true
         },
         {
           "type": "cards",
