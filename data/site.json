@@ -210,6 +210,103 @@
       ]
     },
     {
+      "path": "/justice-for-jacky/",
+      "title": "Justice for Jacky: Sacramento Rally",
+      "description": "National Jacky Liang Day, Sat Dec 12, 2026, 11:00 AM–12:30 PM at the California State Capitol West Steps. Volunteer sign-up, fliers and details.",
+      "ogImage": "/assets/justice-for-jacky/og.jpg",
+      "aliases": [
+        "/jacky/"
+      ],
+      "intro": "National Jacky Liang Day · Saturday, December 12, 2026 · 11:00 AM–12:30 PM · California State Capitol, West Steps",
+      "blocks": [
+        {
+          "type": "feature",
+          "image": "/assets/justice-for-jacky/sacramento-rally-flier.jpg",
+          "imageAlt": "Justice for Jacky: Sacramento Rally for Justice flier, Saturday December 12, 2026, 11:00 AM to 12:30 PM, California State Capitol West Steps",
+          "imageNarrow": true,
+          "imageHref": "/assets/justice-for-jacky/sacramento-rally-flier.jpg",
+          "heading": "Sacramento Rally for Justice",
+          "body": "cPALSs, NVCC and VACOS are partnering with UCA (United Chinese Americans) to call for Justice for Jacky. Let's come together as ONE COMMUNITY to stand against violence and support Jacky's family.",
+          "paragraphs": [
+            "<strong>When:</strong> Saturday, December 12, 2026, 11:00 AM–12:30 PM",
+            "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
+            "<a class=\"btn\" href=\"https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer</a>",
+            "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\">cpalss.com/justice-for-jacky</a>"
+          ]
+        },
+        {
+          "type": "cards",
+          "heading": "Volunteer shifts",
+          "items": [
+            {
+              "title": "Setup · 9:00–11:30 AM",
+              "body": "Get the West Steps ready before the rally.",
+              "href": "https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802"
+            },
+            {
+              "title": "Ushering · 10:00 AM–12:30 PM",
+              "body": "Welcome and guide attendees during the rally.",
+              "href": "https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802"
+            },
+            {
+              "title": "Teardown · 12:00–2:30 PM",
+              "body": "Pack up and clear the West Steps after the rally.",
+              "href": "https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "heading": "Fliers to share",
+          "lead": "Tap a flier to enlarge it, or use the download links below.",
+          "framed": true,
+          "noun": "flier",
+          "id": "jfj-fliers",
+          "items": [
+            {
+              "image": "/assets/justice-for-jacky/sacramento-rally-flier.jpg",
+              "caption": "Sacramento Rally for Justice"
+            },
+            {
+              "image": "/assets/justice-for-jacky/national-jacky-liang-day-flyer.jpg",
+              "caption": "National Jacky Liang Day (UCA)",
+              "sub": "Rallies in cities across the country on 12/12"
+            },
+            {
+              "image": "/assets/justice-for-jacky/volunteer-signup-qr.png",
+              "caption": "Volunteer sign-up QR code"
+            }
+          ]
+        },
+        {
+          "type": "links",
+          "heading": "Downloads",
+          "items": [
+            {
+              "label": "Sacramento rally flier (JPG)",
+              "href": "/assets/justice-for-jacky/sacramento-rally-flier.jpg"
+            },
+            {
+              "label": "National Jacky Liang Day flyer (JPG)",
+              "href": "/assets/justice-for-jacky/national-jacky-liang-day-flyer.jpg"
+            },
+            {
+              "label": "Volunteer sign-up QR code (PNG)",
+              "href": "/assets/justice-for-jacky/volunteer-signup-qr.png"
+            },
+            {
+              "label": "Volunteer sign-up on Bugle",
+              "href": "https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802"
+            },
+            {
+              "label": "United Chinese Americans (UCA)",
+              "href": "https://ucausa.org/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "path": "/about/",
       "title": "Mission & History",
       "description": "The mission and history of Community Partners Advocate of Little Saigon Sacramento (cPALSs), a 501(c)(3) nonprofit founded in 2012.",
