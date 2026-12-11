@@ -230,8 +230,9 @@
           "paragraphs": [
             "<strong>When:</strong> Saturday, December 12, 2026, 11:00 AM–12:30 PM",
             "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
-            "<a class=\"btn\" href=\"https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer</a>",
-            "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\">cpalss.com/justice-for-jacky</a>"
+            "<a class=\"btn\" href=\"https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer</a> <a class=\"btn btn-ghost\" href=\"/justice-for-jacky/press-release/\">Press release</a>",
+            "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\">cpalss.com/justice-for-jacky</a>",
+            "<button type=\"button\" class=\"btn btn-ghost\" data-share data-share-url=\"https://cpalss.com/justice-for-jacky/\" data-share-title=\"Justice for Jacky: Sacramento Rally\" data-share-text=\"National Jacky Liang Day rally, Sat Dec 12, 11 AM–12:30 PM, CA State Capitol West Steps. Volunteer, fliers and details:\">Share this page</button>"
           ],
           "imageAlign": "start",
           "imageBleed": true
@@ -286,6 +287,10 @@
           "type": "links",
           "heading": "Resources",
           "items": [
+            {
+              "label": "Press release",
+              "href": "/justice-for-jacky/press-release/"
+            },
             {
               "label": "Sacramento rally flier (JPG)",
               "href": "/assets/justice-for-jacky/sacramento-rally-flier.jpg"
@@ -362,7 +367,7 @@
           "type": "text",
           "heading": "About NVCC",
           "paragraphs": [
-            "The NorCal Vietnamese Chamber of Commerce (NVCC) advocates for Vietnamese American businesses and merchants in Greater Sacramento and works to foster entrepreneurship and economic development in the Vietnamese community. NVCC and cPALSs share a common origin: cPALSs began as the nonprofit arm of the chamber that became NVCC."
+            "Founded in 2010 as the Greater Sacramento Vietnamese American Chamber of Commerce (GSVACC), the NorCal Vietnamese Chamber of Commerce (NVCC) advocates for Vietnamese American businesses and merchants in Greater Sacramento and works to foster entrepreneurship and economic development in the Vietnamese community. NVCC and cPALSs share a common origin: cPALSs began as the chamber's nonprofit arm."
           ]
         },
         {
@@ -380,8 +385,7 @@
             "###"
           ]
         }
-      ],
-      "hidden": true
+      ]
     },
     {
       "path": "/about/",

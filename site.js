@@ -276,3 +276,27 @@
 
   boot();
 })();
+
+/* Share buttons: <button data-share data-share-url data-share-title data-share-text>.
+   Uses the Web Share API (phone share sheet); otherwise copies the link. */
+(function () {
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("[data-share]");
+    if (!btn) return;
+    e.preventDefault();
+    var url = btn.getAttribute("data-share-url") || location.href;
+    var data = { title: btn.getAttribute("data-share-title") || document.title, text: btn.getAttribute("data-share-text") || "", url: url };
+    var label = btn.textContent;
+    function copied(ok) {
+      btn.textContent = ok ? "Link copied" : "Copy failed";
+      setTimeout(function () { btn.textContent = label; }, 2000);
+    }
+    if (navigator.share) {
+      navigator.share(data).catch(function () {});
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(url).then(function () { copied(true); }, function () { copied(false); });
+    } else {
+      window.prompt("Copy this link:", url);
+    }
+  });
+})();
