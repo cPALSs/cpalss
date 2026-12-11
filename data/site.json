@@ -115,6 +115,12 @@
         {
           "type": "text",
           "heading": "UPLIFTING",
+          "memberOf": {
+            "label": "Member of",
+            "name": "Elk Grove Chamber of Commerce",
+            "href": "https://www.elkgroveca.com/",
+            "logo": "/assets/members/elk-grove-chamber-vertical.jpg"
+          },
           "lead": "<span class=\"visually-hidden\">Uniting People with Leaders to Innovate and Flourish Together through Inspiration, Nobility and Goodwill</span><span aria-hidden=\"true\"><span class=\"acrostic\">U</span>niting <span class=\"acrostic\">P</span>eople with <span class=\"acrostic\">L</span>eaders to <span class=\"acrostic\">I</span>nnovate and <span class=\"acrostic\">F</span>lourish <span class=\"acrostic\">T</span>ogether through <span class=\"acrostic\">I</span>nspiration, <span class=\"acrostic\">N</span>obility and <span class=\"acrostic\">G</span>oodwill</span>",
           "paragraphs": [
             "Our mission is to engage in community development and enrichment by supporting and connecting community partners with residences, resources, recreations, and referral resources, such as local business services, statewide government assistance programs, and other community resources to local underserved communities.",

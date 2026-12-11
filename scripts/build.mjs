@@ -210,11 +210,26 @@ const blockRenderers = {
     const list = b.list?.length
       ? `<ul class="content-list">${b.list.map((item) => `<li>${item}</li>`).join("")}</ul>`
       : "";
-    return `<section class="block block-text">
-      ${b.heading ? `<h2>${esc(b.heading)}</h2>` : ""}
+    const body = `${b.heading ? `<h2>${esc(b.heading)}</h2>` : ""}
       ${b.lead ? `<p class="lead">${b.lead}</p>` : ""}
       ${(b.paragraphs || []).map((p) => `<p>${p}</p>`).join("\n      ")}
-      ${list}
+      ${list}`;
+    const m = b.memberOf;
+    if (!m?.logo) {
+      return `<section class="block block-text">
+      ${body}
+    </section>`;
+    }
+    const size = imageSize(m.logo);
+    const dims = size ? ` width="${size.width}" height="${size.height}"` : "";
+    return `<section class="block block-text block-text-member">
+      <div class="block-text-main">
+      ${body}
+      </div>
+      <aside class="member-of" aria-label="${esc(m.label || "Member of")}">
+        <p class="member-of-label">${esc(m.label || "Member of")}</p>
+        <a class="member-of-logo" href="${esc(m.href)}" target="_blank" rel="noopener"><img src="${esc(m.logo)}" alt="${esc(m.name)}"${dims} loading="lazy" decoding="async" /></a>
+      </aside>
     </section>`;
   },
   table(b) {
