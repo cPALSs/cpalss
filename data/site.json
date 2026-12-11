@@ -317,7 +317,7 @@
     {
       "path": "/justice-for-jacky/press-release/",
       "title": "Press release: Sacramento Rally for Justice",
-      "description": "Sacramento joins National Jacky Liang Day with a rally for justice at the California State Capitol, Sat Dec 12, 2026.",
+      "description": "Sacramento joins National Jacky Liang Day, a nationwide day of remembrance and action, with a rally at the California State Capitol West Steps, Sat Dec 12, 2026.",
       "ogImage": "/assets/justice-for-jacky/og.jpg",
       "breadcrumb": [
         {
@@ -329,13 +329,15 @@
       "blocks": [
         {
           "type": "text",
-          "heading": "Sacramento Joins National Jacky Liang Day With Rally for Justice at the State Capitol",
-          "lead": "Community organizations call on residents to stand together against violence and support Jacky Liang's family",
+          "heading": "Sacramento Joins National Jacky Liang Day: A Day of Remembrance and Action at the State Capitol",
+          "lead": "Sacramento Rally for Justice on December 12 honors Jacky Jiecai Liang and calls for safety and dignity for all",
           "paragraphs": [
             "SACRAMENTO, Calif., Dec. 11, 2026 — Community Partners Advocate of Little Saigon Sacramento (cPALSs), NVCC and VACOS are partnering with United Chinese Americans (UCA) to hold the Sacramento Rally for Justice on National Jacky Liang Day, Saturday, December 12, 2026, from 11:00 AM to 12:30 PM on the West Steps of the California State Capitol.",
-            "The Sacramento rally is one of the National Jacky Liang Day events UCA has organized in cities across the country on 12/12, calling for Justice for Jacky. Jie Cai \"Jacky\" Liang, a 42-year-old chef at a Brooklyn restaurant, died nine days after three teens attacked him on the New York City subway on Nov. 25.",
+            "Sacramento joins community leaders, families, interfaith allies and residents across the United States, with solidarity gatherings in Canada and Europe, for National Jacky Liang Day: a day of remembrance and action to honor the life of Jacky Liang (梁杰财) and call for urgent reforms to protect public safety and working families. The national day was initiated and organized by UCA with its local chapters and community allies.",
+            "Jacky Liang, a 42-year-old chef, husband and father, was attacked on the New York City subway while commuting home from work on the eve of Thanksgiving, and later died of his injuries. His death has sparked widespread grief and outrage, and drawn attention to the daily risks faced by essential workers.",
             "\"There is a place for everyone in the pursuit of peace. Every voice matters, every action counts, and every act of solidarity has the power to make a difference,\" said Ellie King, Chairwoman of Community Partners Advocate of Little Saigon Sacramento (cPALSs).",
-            "Organizers invite the community to come together as ONE COMMUNITY to stand against violence, support Jacky's family and call for justice."
+            "\"Jacky Liang represents the backbone of our communities—an immigrant worker who labored tirelessly to provide for his family, asking for nothing more than to return home safely at the end of his shift,\" said Haipei Shue, President of United Chinese Americans, in UCA's national announcement. \"When a working father loses his life on a routine commute, it is not just a tragedy for one family; it is a wake-up call for our entire society. On December 12, we stand together across racial and cultural lines to say: enough is enough. Something must change.\"",
+            "The core demands of National Jacky Liang Day are justice for Jacky Liang, safety and dignity for all, and solidarity across our communities. Organizers invite Sacramento to come together as ONE COMMUNITY to stand against violence and support Jacky's family."
           ]
         },
         {
@@ -346,6 +348,9 @@
             "<strong>When:</strong> Saturday, December 12, 2026, 11:00 AM–12:30 PM",
             "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
             "<strong>Volunteer:</strong> Help is needed with setup (9:00–11:30 AM), ushering (10:00 AM–12:30 PM) and teardown (12:00–2:30 PM). Sign up at <a href=\"https://cpalss.com/jacky/\">cpalss.com/jacky</a>."
+          ],
+          "paragraphs": [
+            "National Jacky Liang Day gatherings feature a 42-second moment of silence honoring Liang's 42 years of life, community voices and testimonies, songs of solidarity, and a call to civic action. Participating cities and times: <a href=\"https://ucausa.org/national-rally\">ucausa.org/national-rally</a>."
           ]
         },
         {
@@ -373,14 +378,15 @@
           "type": "text",
           "heading": "About UCA",
           "paragraphs": [
-            "United Chinese Americans (UCA) is a nationwide nonprofit and nonpartisan federation and civic movement, formed at the first Chinese American Convention in September 2016. Based in Washington, D.C., UCA brings together 12 local chapters and more than 30 community partners around civic engagement and political participation, the next generation, Chinese American culture and identity, and mental health and emotional well-being."
+            "UCA is a nationwide nonpartisan, nonprofit coalition dedicated to enriching and empowering Chinese Americans through civic participation, political engagement, heritage sharing and youth leadership development. At UCA, everything is about community building."
           ]
         },
         {
           "type": "text",
-          "heading": "Media contact",
+          "heading": "Media contacts",
           "paragraphs": [
-            "Ellie King, cPALSs · <a href=\"mailto:ellie@cpalss.com\">ellie@cpalss.com</a> · <a href=\"tel:+19162794284\">(916) 279-4284</a>",
+            "<strong>Sacramento:</strong> Ellie King, cPALSs · <a href=\"mailto:ellie@cpalss.com\">ellie@cpalss.com</a> · <a href=\"tel:+19162794284\">(916) 279-4284</a>",
+            "<strong>National (UCA):</strong> Ray Liang · <a href=\"mailto:info@ucausa.org\">info@ucausa.org</a> · <a href=\"tel:+13043629935\">(304) 362-9935</a>",
             "###"
           ]
         }
