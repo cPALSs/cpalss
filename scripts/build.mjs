@@ -96,7 +96,7 @@ function renderHead(page) {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}" />
-  <link rel="canonical" href="${esc(canonical)}" />
+${page.hidden ? '  <meta name="robots" content="noindex" />\n' : ""}  <link rel="canonical" href="${esc(canonical)}" />
   <meta property="og:site_name" content="cPALSs" />
   <meta property="og:title" content="${esc(title)}" />
   <meta property="og:description" content="${esc(desc)}" />
@@ -468,7 +468,7 @@ const blockRenderers = {
   feature(b) {
     const pic = b.image ? img(b.image, b.imageAlt) : "";
     const media = b.image
-      ? `<div class="feature-media${b.imageNarrow ? " feature-media-narrow" : ""}">${b.imageHref ? `<a${linkAttrs(b.imageHref)}>${pic}</a>` : pic}</div>`
+      ? `<div class="feature-media${b.imageNarrow ? " feature-media-narrow" : ""}${b.imageAlign === "start" ? " feature-media-start" : ""}${b.imageBleed ? " feature-media-bleed" : ""}">${b.imageHref ? `<a${linkAttrs(b.imageHref)}>${pic}</a>` : pic}</div>`
       : "";
     const text = b.heading || b.paragraphs || b.body
       ? `<div class="feature-text">
@@ -650,6 +650,7 @@ write(
 
 const today = new Date().toISOString().slice(0, 10);
 const urls = site.pages
+  .filter((p) => !p.hidden)
   .map(
     (p) => `  <url>
     <loc>${esc(absUrl(p.path))}</loc>

@@ -232,7 +232,9 @@
             "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
             "<a class=\"btn\" href=\"https://app.buglevolunteers.com/registration?id=c6adef83-84b9-4267-9d9b-36df1d66b802\" target=\"_blank\" rel=\"noopener\">Sign up to volunteer</a>",
             "Please share this page with your friends and networks: <a href=\"https://cpalss.com/justice-for-jacky/\">cpalss.com/justice-for-jacky</a>"
-          ]
+          ],
+          "imageAlign": "start",
+          "imageBleed": true
         },
         {
           "type": "cards",
@@ -258,7 +260,7 @@
         {
           "type": "gallery",
           "heading": "Fliers to share",
-          "lead": "Tap a flier to enlarge it, or use the download links below.",
+          "lead": "Download the fliers and QR code from Resources below.",
           "framed": true,
           "noun": "flier",
           "id": "jfj-fliers",
@@ -282,7 +284,7 @@
         },
         {
           "type": "links",
-          "heading": "Downloads",
+          "heading": "Resources",
           "items": [
             {
               "label": "Sacramento rally flier (JPG)",
@@ -307,6 +309,79 @@
           ]
         }
       ]
+    },
+    {
+      "path": "/justice-for-jacky/press-release/",
+      "title": "Press release: Sacramento Rally for Justice",
+      "description": "Sacramento joins National Jacky Liang Day with a rally for justice at the California State Capitol, Sat Dec 12, 2026.",
+      "ogImage": "/assets/justice-for-jacky/og.jpg",
+      "breadcrumb": [
+        {
+          "label": "Justice for Jacky",
+          "href": "/justice-for-jacky/"
+        }
+      ],
+      "intro": "FOR IMMEDIATE RELEASE · December 11, 2026",
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Sacramento Joins National Jacky Liang Day With Rally for Justice at the State Capitol",
+          "lead": "Community organizations call on residents to stand together against violence and support Jacky Liang's family",
+          "paragraphs": [
+            "SACRAMENTO, Calif., Dec. 11, 2026 — Community Partners Advocate of Little Saigon Sacramento (cPALSs), NVCC and VACOS are partnering with United Chinese Americans (UCA) to hold the Sacramento Rally for Justice on National Jacky Liang Day, Saturday, December 12, 2026, from 11:00 AM to 12:30 PM on the West Steps of the California State Capitol.",
+            "The Sacramento rally is one of the National Jacky Liang Day events UCA has organized in cities across the country on 12/12, calling for Justice for Jacky. Jie Cai \"Jacky\" Liang, a 42-year-old chef at a Brooklyn restaurant, died nine days after three teens attacked him on the New York City subway on Nov. 25.",
+            "<mark>[QUOTE NEEDED from Ellie King or Kevin P. Nguyen]</mark>",
+            "Organizers invite the community to come together as ONE COMMUNITY to stand against violence, support Jacky's family and call for justice."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Event details",
+          "list": [
+            "<strong>What:</strong> Sacramento Rally for Justice, National Jacky Liang Day",
+            "<strong>When:</strong> Saturday, December 12, 2026, 11:00 AM–12:30 PM",
+            "<strong>Where:</strong> California State Capitol, West Steps, 1315 10th St, Sacramento, CA 95814",
+            "<strong>Volunteer:</strong> Help is needed with setup (9:00–11:30 AM), ushering (10:00 AM–12:30 PM) and teardown (12:00–2:30 PM). Sign up at <a href=\"https://cpalss.com/jacky/\">cpalss.com/jacky</a>."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "About cPALSs",
+          "paragraphs": [
+            "Community Partners Advocate of Little Saigon Sacramento (cPALSs) engages in community development and enrichment by connecting community partners with residents, resources, recreation and referral resources for local underserved communities. Registered in California in 2012, cPALSs received 501(c)(3) tax-exempt status in 2016."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "About VACOS",
+          "paragraphs": [
+            "Since 2008, the Vietnamese American Community of Sacramento (VACOS) has served the Vietnamese American community of greater Sacramento, largely first-generation immigrants and refugees from Vietnam and Southeast Asia. Its mission is to cultivate a vibrant, strong Vietnamese community through the promotion of cultural, civic, social and political development. VACOS programs include the Lunar New Year and Mid-Autumn festivals, an annual health fair, an annual safety and security clinic, and voter education and registration."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "About NVCC",
+          "paragraphs": [
+            "The NorCal Vietnamese Chamber of Commerce (NVCC) advocates for Vietnamese American businesses and merchants in Greater Sacramento and works to foster entrepreneurship and economic development in the Vietnamese community. NVCC and cPALSs share a common origin: cPALSs began as the nonprofit arm of the chamber that became NVCC."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "About UCA",
+          "paragraphs": [
+            "<mark>[ABOUT UCA, only if UCA supplies its own]</mark>"
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Media contact",
+          "paragraphs": [
+            "Ellie King, cPALSs · <a href=\"mailto:ellie@cpalss.com\">ellie@cpalss.com</a>",
+            "###"
+          ]
+        }
+      ],
+      "hidden": true
     },
     {
       "path": "/about/",

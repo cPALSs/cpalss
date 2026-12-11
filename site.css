@@ -1194,6 +1194,32 @@ h3 {
   z-index: 2;
 }
 
+/* Phones: card follows the image's own shape, no frame or blur bars */
+@media (max-width: 760px) {
+  .gallery-blur .gallery-frame {
+    aspect-ratio: auto;
+    background: #fff;
+  }
+
+  .gallery-blur .gallery-item img {
+    height: auto;
+  }
+
+  .gallery-blur .gallery-frame-bg {
+    display: none;
+  }
+
+  /* No tap-to-open on phones: people pinch-zoom the page instead */
+  .gallery-blur .gallery-frame > a:first-child {
+    pointer-events: none;
+    cursor: auto;
+  }
+
+  .gallery-blur .gallery-zoom {
+    display: none;
+  }
+}
+
 .gallery-zoom {
   position: absolute;
   right: 0.6rem;
@@ -1267,9 +1293,29 @@ h3 {
   margin-top: 0;
 }
 
+.feature-media-start {
+  justify-self: start;
+}
+
 @media (max-width: 760px) {
   .block-feature {
     grid-template-columns: 1fr;
+  }
+
+  /* imageBleed: flier spans the viewport edge to edge on phones */
+  .feature-media-bleed {
+    max-width: none;
+    width: auto;
+    justify-self: stretch;
+    margin-inline: calc(-1 * var(--space));
+  }
+
+  .feature-media-bleed img {
+    border-radius: 0;
+  }
+
+  .feature-media-bleed a {
+    pointer-events: none;
   }
 }
 
