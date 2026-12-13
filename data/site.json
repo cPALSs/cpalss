@@ -291,22 +291,27 @@
           "heading": "Memories",
           "items": [
             {
-              "image": "/assets/justice-for-jacky/memories/rally-01.jpg",
-              "alt": "Two rally supporters smile while holding a Justice for Jacky sign"
+              "image": "/assets/justice-for-jacky/memories/rally-04.jpg",
+              "alt": "Rally crowd seated on the California State Capitol West Steps with Justice for Jacky signs"
+            },
+            {
+              "image": "/assets/justice-for-jacky/memories/rally-05.jpg",
+              "alt": "Speakers at the podium beside a memorial portrait and flowers"
+            },
+            {
+              "image": "/assets/justice-for-jacky/memories/rally-06.jpg",
+              "alt": "Crowd with signs in front of the Capitol Christmas tree"
             },
             {
               "image": "/assets/justice-for-jacky/memories/rally-02.jpg",
               "alt": "Supporters hold signs on the California State Capitol West Steps"
-            },
-            {
-              "image": "/assets/justice-for-jacky/memories/rally-03.jpg",
-              "alt": "People gather on the Capitol steps for the rally"
             }
           ],
           "more": {
             "label": "See all",
             "href": "https://photos.app.goo.gl/GVHWkQyDdmKVwAZg9"
-          }
+          },
+          "credit": "Photos: cPALSs volunteers and community members"
         },
         {
           "type": "links",
