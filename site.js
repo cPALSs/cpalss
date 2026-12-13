@@ -303,3 +303,20 @@
     }
   });
 })();
+
+/* Post-event notices (same protocol as elkgrovetoydrive.com, Bao 12/12/26): a link with
+   data-notice="key" opens <dialog id="notice-key"> (rendered from page.notices in site.json)
+   instead of following the link. Remove the page's notice key to restore the plain link. */
+(function () {
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest && e.target.closest("[data-notice]");
+    if (!el) return;
+    var dialog = document.getElementById("notice-" + el.getAttribute("data-notice"));
+    if (!dialog || typeof dialog.showModal !== "function") return;
+    e.preventDefault();
+    dialog.showModal();
+  }, true);
+  document.addEventListener("click", function (e) {
+    if (e.target && e.target.classList && e.target.classList.contains("site-notice-dialog")) e.target.close();
+  });
+})();

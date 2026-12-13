@@ -19,6 +19,29 @@ const isExternal = (href = "") => /^https?:\/\//.test(href) || href.startsWith("
 const linkAttrs = (href) =>
   /^https?:\/\//.test(href) ? ` href="${esc(href)}" target="_blank" rel="noopener"` : ` href="${esc(href)}"`;
 
+// Post-event notices: a link with data-notice="key" opens the page's notices[key] dialog instead (site.js).
+const noticeAttr = (key) => (key ? ` data-notice="${esc(key)}"` : "");
+
+function renderNotices(page) {
+  return Object.entries(page.notices || {})
+    .map(([key, n]) => {
+      const actions = (n.actions || [])
+        .map((a, i) => `<a class="btn${i === 0 ? "" : " btn-ghost"}"${linkAttrs(a.href)}>${esc(a.label)}${isExternal(a.href) ? ' <span class="ext" aria-hidden="true">↗</span>' : ""}</a>`)
+        .join(" ");
+      return `<dialog id="notice-${esc(key)}" class="ls-dialog site-notice-dialog" aria-labelledby="notice-${esc(key)}-title">
+    <div class="ls-dialog-inner">
+      <div class="ls-dialog-header">
+        <h2 class="ls-dialog-title" id="notice-${esc(key)}-title">${esc(n.title || "")}</h2>
+        <form method="dialog"><button class="site-notice-close" aria-label="Close">×</button></form>
+      </div>
+      <div class="ls-dialog-body">${(n.body || []).map((t) => `<p>${esc(t)}</p>`).join("")}</div>
+      ${actions ? `<div class="ls-dialog-actions">${actions}</div>` : ""}
+    </div>
+  </dialog>`;
+    })
+    .join("\n  ");
+}
+
 function outFile(urlPath) {
   const rel = urlPath.replace(/^\//, "");
   return path.join(ROOT, rel, "index.html");
@@ -344,7 +367,7 @@ const blockRenderers = {
       .map((c) => {
         const inner = `<h3>${esc(c.title)}${c.href && isExternal(c.href) ? ' <span class="ext" aria-hidden="true">↗</span>' : ""}</h3>${c.body ? `<p>${c.body}</p>` : ""}`;
         return c.href
-          ? `<a class="card card-link"${linkAttrs(c.href)}>${inner}</a>`
+          ? `<a class="card card-link"${linkAttrs(c.href)}${noticeAttr(c.notice)}>${inner}</a>`
           : `<div class="card">${inner}</div>`;
       })
       .join("\n      ");
@@ -371,7 +394,7 @@ const blockRenderers = {
         if (!isRefs) return `<a class="btn btn-ghost"${linkAttrs(l.href)}>${esc(l.label)} →</a>`;
         const host = isExternal(l.href) ? hostOf(l.href) : "";
         const hostHtml = host ? ` <span class="ref-host">${esc(host)}</span>` : "";
-        return `<li><a${linkAttrs(l.href)}>${esc(l.label)}${isExternal(l.href) ? ' <span class="ext" aria-hidden="true">↗</span>' : ""}</a>${hostHtml}</li>`;
+        return `<li><a${linkAttrs(l.href)}${noticeAttr(l.notice)}>${esc(l.label)}${isExternal(l.href) ? ' <span class="ext" aria-hidden="true">↗</span>' : ""}</a>${hostHtml}</li>`;
       })
       .join("");
     return `<section class="block block-links${variant}">${heading}${isRefs ? `<ul class="ref-list">${items}</ul>` : items}</section>`;
@@ -435,6 +458,23 @@ const blockRenderers = {
         </div>
         ${b.note ? `<p class="table-note">${b.note}</p>` : ""}
       </figure>
+    </section>`;
+  },
+  // Event photo thumbnails + "See all" link to the shared album (Bao 12/12/26).
+  photos(b) {
+    const group = b.id || "photos";
+    const thumbs = (b.items || [])
+      .map((g) => `<a class="photo-thumb" href="${esc(g.image)}" data-ls-lightbox data-ls-lightbox-group="${esc(group)}" data-ls-lightbox-alt="${esc(g.alt)}" aria-label="Enlarge photo: ${esc(g.alt)}">${img(g.image, g.alt)}</a>`)
+      .join("\n        ");
+    const more = b.more ? `<p class="photos-more"><a class="btn btn-ghost"${linkAttrs(b.more.href)}>${esc(b.more.label || "See all")}${isExternal(b.more.href) ? ' <span class="ext" aria-hidden="true">↗</span>' : ""}</a></p>` : "";
+    return `<section class="block block-photos">
+      ${b.heading ? `<h2>${esc(b.heading)}</h2>` : ""}
+      ${b.lead ? `<p class="lead">${b.lead}</p>` : ""}
+      <div class="photo-thumbs">
+        ${thumbs}
+      </div>
+      ${b.credit ? `<p class="photos-credit">${esc(b.credit)}</p>` : ""}
+      ${more}
     </section>`;
   },
   gallery(b) {
@@ -592,7 +632,7 @@ ${renderHead(page)}
     ${blocks.join("\n    ")}
     </div>
   </main>
-  ${renderFooter()}
+  ${renderFooter()}${page.notices ? `\n  ${renderNotices(page)}` : ""}
   ${chartScripts}
   <script src="/vendor/lsds/lsds.iife.js" defer></script>
   <script src="/site.js" defer></script>
